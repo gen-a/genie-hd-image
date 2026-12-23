@@ -1,8 +1,19 @@
 # Changelog
 
-## Unreleased
+All notable changes to Genie HD Image will be documented in this file.
 
-- Replaced the scaffold example with the `HDImage` pyramid generator.
-- Added independent tile width/height and top/right/bottom/left overlap settings.
-- Generate JPEG tiles through `genie/image`, with a default quality of 80.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and the project adheres to [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-23
+
+### Added
+
+- Added the `HDImage` multi-resolution pyramid generator.
+- Added independent tile width and height configuration.
+- Added configurable top, right, bottom, and left overlap.
+- Added JPEG tile generation through `genie/image`, with a default quality of 80.
+- Added pyramid metadata generation.
 - Added tests for pyramid output, metadata, configuration, and validation.

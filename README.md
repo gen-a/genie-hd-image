@@ -8,7 +8,7 @@ resizing, cropping, and encoding.
 ## Requirements
 
 - PHP 8.2 or later
-- `genie/image` 1.x
+- `genie/image` ^1.1
 - The Imagick PHP extension (required by the default `genie/image` driver)
 
 ## Installation
