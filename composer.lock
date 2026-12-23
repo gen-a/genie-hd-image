@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4ee1ee4d14cdd8ac21a14e1948f49764",
+    "content-hash": "023c9da37ba5406201f6a9eb0e5ca6e8",
     "packages": [
         {
             "name": "genie/image",
-            "version": "v1.0.0",
+            "version": "v1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/gen-a/genie-image.git",
-                "reference": "59a14ab579104ff7da2758bc0a435c2f71b9d429"
+                "reference": "09bd5fbd7e0e4c5e555dd7a84409fc6ad5b307ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/gen-a/genie-image/zipball/59a14ab579104ff7da2758bc0a435c2f71b9d429",
-                "reference": "59a14ab579104ff7da2758bc0a435c2f71b9d429",
+                "url": "https://api.github.com/repos/gen-a/genie-image/zipball/09bd5fbd7e0e4c5e555dd7a84409fc6ad5b307ff",
+                "reference": "09bd5fbd7e0e4c5e555dd7a84409fc6ad5b307ff",
                 "shasum": ""
             },
             "require": {
@@ -26,7 +26,9 @@
                 "php": ">=8.2"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5"
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^12.5"
             },
             "type": "library",
             "autoload": {
@@ -41,10 +43,10 @@
             "description": "Immutable, lazy-loaded image processing library for PHP, powered by Imagick, with geometric transformations and ICC color management.",
             "support": {
                 "issues": "https://github.com/gen-a/genie-image/issues",
-                "source": "https://github.com/gen-a/genie-image/tree/v1.0.0"
+                "source": "https://github.com/gen-a/genie-image/tree/v1.1.0"
             },
-            "time": "2026-12-07T05:07:00+00:00",
-            "published-time": "2026-12-07T17:04:00+00:00"
+            "time": "2026-12-23T18:35:15+00:00",
+            "published-time": "2026-12-23T18:35:52+00:00"
         }
     ],
     "packages-dev": [
