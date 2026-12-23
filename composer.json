@@ -1,0 +1,45 @@
+
+{
+    "name": "genie/hd-image",
+    "description": "Generate multi-resolution tiled images for high-resolution image viewing",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "genie/image": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Genie\\HdImage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Genie\\HdImage\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "quality": [
+            "@quality:style",
+            "@quality:analyse",
+            "@quality:test"
+        ],
+        "quality:style": "@php vendor/bin/php-cs-fixer fix --dry-run --diff",
+        "quality:analyse": "@php vendor/bin/phpstan analyse",
+        "quality:test": "@php vendor/bin/phpunit",
+        "checkup": [
+            "@php vendor/bin/php-cs-fixer fix",
+            "@php vendor/bin/phpstan analyse",
+            "@php vendor/bin/phpunit"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    }
+}
